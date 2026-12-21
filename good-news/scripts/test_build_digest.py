@@ -17,6 +17,7 @@ class Tests(unittest.TestCase):
         self.assertEqual(clean("Guter Text. Der Beitrag X erschien zuerst auf Good News."), "Guter Text.")
         self.assertEqual(clean('<img src="https://x/a.webp" hspace="5">Ein Satz.'), "Ein Satz.")
         self.assertEqual(clean('&lt;img src="https://x/a.webp"&gt;Ein Satz.'), "Ein Satz.")
+        self.assertEqual(clean("Dirt is good for kids. Source"), "Dirt is good for kids.")
         self.assertLessEqual(len(clean("word " * 200)), 241)
 
     def test_parse_drops_unsafe_links_and_missing_dates(self):

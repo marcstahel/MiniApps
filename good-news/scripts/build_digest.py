@@ -18,6 +18,7 @@ def clean(text, limit=240):
         text = html.unescape(re.sub(r"</?[a-zA-Z][^>]*>", " ", text or ""))
     text = re.sub(r"\s+", " ", text).strip()
     text = re.sub(r"\s*(The post|Der Beitrag) .{0,400}?(appeared first on|erschien zuerst auf) .*$", "", text)
+    text = re.sub(r"(?<=[.!?]) Source$", "", text)
     text = re.sub(r"\s*(\[…\]|\[\.\.\.\])\s*$", "…", text)
     if len(text) > limit:
         text = text[:limit].rsplit(" ", 1)[0].rstrip(" ,;:.–-") + "…"
