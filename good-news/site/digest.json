@@ -1,39 +1,39 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "items": [
     {
-      "title": "Postzentrale im Tessin – Wo Briefe von Kindern an den Weihnachtsmann ankommen",
-      "text": "Kinderbriefe an den Weihnachtsmann landen im Tessin, und alle werden beantwortet.",
-      "link": "https://www.srf.ch/news/schweiz/postzentrale-im-tessin-wo-briefe-von-kindern-an-den-weihnachtsmann-ankommen",
+      "title": "Appenzeller Kulturgut – Zipfelchappen lismen: Wie Frauen das Handwerk erhalten",
+      "text": "Im Appenzellerland lismen Frauen seit langer Zeit Zipfelchappen. Warum gibt es gerade dort diese Tradition?",
+      "link": "https://www.srf.ch/news/schweiz/appenzeller-kulturgut-zipfelchappen-lismen-wie-frauen-das-handwerk-erhalten",
       "source": "SRF Good News",
       "lang": "de"
     },
     {
-      "title": "Frankreich streicht die eheliche Pflicht zu Sex, Deutschland verschärft das Umweltstrafrecht, 280 neue Elektrobusse für Hamburg",
-      "text": "Sechs gute Nachrichten für einen guten Wochenstart.",
-      "link": "https://goodnews.eu/frankreich-streicht-die-eheliche-pflicht-zu-sex-deutschland-verschaerft-das-umweltstrafrecht-280-neue-elektrobusse-fuer-hamburg/",
+      "title": "Advent, Advent, das vierte Lichtlein brennt!",
+      "text": "Heute ist der vierte Advent – Zeit für die letzte Ausgabe unserer Good Christmas Kampagne. Was euch erwartet? Weihnachtliche Good News und jede Menge Geschenke-Inspiration.",
+      "link": "https://goodnews.eu/advent-advent-das-vierte-lichtlein-brennt/",
       "source": "Good News",
       "lang": "de"
     },
     {
-      "title": "What went right this week: the good news that matters",
-      "text": "Bhutan defeats malaria, UK life expectancy at a record high, and bison return to ancient habitats.",
-      "link": "https://www.positive.news/society/good-news-stories-from-week-51-of-2026/",
-      "source": "Positive News",
-      "lang": "en"
-    },
-    {
-      "title": "The Traveling Museum of Palestinian Nature",
-      "text": "",
-      "link": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/",
+      "title": "How Bogotá Took Back Its Streets With Paint and Plants",
+      "text": "The junction between Calle 75 and Carrera 22 used to be a pedestrian’s nightmare, recalls Johanna Morales. In Bogotá’s bohemian San Felipe neighborhood, reckless driving and insufficient speed restrictions had made crossing the road a…",
+      "link": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
       "source": "Reasons to be Cheerful",
       "lang": "en"
     },
     {
-      "title": "Bangladesh cuts WASH deaths by 60%, Islamabad scales up hepatitis C screening, family-based rehabilitation",
-      "text": "",
-      "link": "https://squirrel-news.net/news/bangladesh-cuts-wash-deaths-by-60-islamabad-scales-up-hepatitis-c-screening/",
+      "title": "Global fire emissions hit record low, global literacy rises, healthy dirt for children",
+      "text": "Today in Squirrel News, global fire emissions fall to the lowest level in 24 years; the global literacy rate continues to rise; and a new study shows how playing in dirt is good for kids. Source",
+      "link": "https://squirrel-news.net/news/global-fire-emissions-hit-record-low-global-literacy-rises-healthy-dirt-for-children/",
       "source": "Squirrel News",
+      "lang": "en"
+    },
+    {
+      "title": "Solar Panels Power Ohio Water Treatment Plant While Floating on its Reservoir",
+      "text": "Clearing two hurdles in one jump, an Ohio city has reined in a water utility’s power consumption with a floating solar panel array on its reservoir. Generating the same amount of power with half the land as a conventional solar farm, the 2…",
+      "link": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
+      "source": "Good News Network",
       "lang": "en"
     }
   ]
