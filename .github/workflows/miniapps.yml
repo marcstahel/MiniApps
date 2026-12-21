@@ -1,0 +1,46 @@
+name: MiniApps
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # 04:17 in Zurich in winter, 05:17 in summer
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: miniapps
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test
+        run: python3 -m unittest discover -s good-news/scripts -p "test_*.py"
+      - name: Build today's Good News edition
+        run: python3 good-news/scripts/build_digest.py
+      - name: Save edition
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add good-news/site/digest.json good-news/data/seen.json
+          git diff --cached --quiet || { git commit -m "Good News: edition $(date +%F)"; git pull --rebase; git push; }
+      - name: Collect all apps
+        run: |
+          mkdir _site
+          cp index.html _site/
+          for app in */site; do cp -r "$app" "_site/${app%/site}"; done
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4

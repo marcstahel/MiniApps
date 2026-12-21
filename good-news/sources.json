@@ -1,0 +1,13 @@
+{
+  "max_items": 5,
+  "max_age_days": 5,
+  "sources": [
+    {"name": "SRF Good News", "lang": "de", "url": "https://www.srf.ch/news/bnf/rss/20211358"},
+    {"name": "Good News", "lang": "de", "url": "https://goodnews.eu/feed/"},
+    {"name": "Positive News", "lang": "en", "url": "https://www.positive.news/feed/"},
+    {"name": "Reasons to be Cheerful", "lang": "en", "url": "https://reasonstobecheerful.world/feed/"},
+    {"name": "Squirrel News", "lang": "en", "url": "https://squirrel-news.net/feed"},
+    {"name": "Good News Network", "lang": "en", "url": "https://www.goodnewsnetwork.org/feed/"}
+  ],
+  "skip_title_words": ["horoscope", "good news in history", "sponsored", "gift guide", "podcast", "anzeige", "gewinnspiel"]
+}
