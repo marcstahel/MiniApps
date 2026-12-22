@@ -2,7 +2,11 @@ name: MiniApps
 
 on:
   schedule:
-    - cron: "17 3 * * *" # 04:17 in Zurich in winter, 05:17 in summer
+    # GitHub can start scheduled runs hours late, so there are several tries (UTC).
+    # The first one builds the edition, later ones only publish it again.
+    - cron: "17 0 * * *"
+    - cron: "47 2 * * *"
+    - cron: "17 4 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -20,7 +24,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.retry.outputs.page_url || steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - name: Test
@@ -43,4 +47,11 @@ jobs:
         with:
           path: _site
       - id: deploy
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      # GitHub sometimes does not find the upload right away: wait, then try once more.
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 45
+      - id: retry
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
