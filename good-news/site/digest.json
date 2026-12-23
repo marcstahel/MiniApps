@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "items": [
     {
-      "title": "Appenzeller Kulturgut – Zipfelchappen lismen: Wie Frauen das Handwerk erhalten",
-      "text": "Im Appenzellerland lismen Frauen seit langer Zeit Zipfelchappen. Warum gibt es gerade dort diese Tradition?",
-      "link": "https://www.srf.ch/news/schweiz/appenzeller-kulturgut-zipfelchappen-lismen-wie-frauen-das-handwerk-erhalten",
+      "title": "Basler Puzzle-Meisterin – «Wenn ich Puzzles mache, rücken alle Probleme in den Hintergrund»",
+      "text": "Basler Puzzlerin holt an den Schweizer Meisterschaften drei Medaillen und baut am weltgrössten Puzzle mit 60'000 Teilen.",
+      "link": "https://www.srf.ch/news/schweiz/basler-puzzle-meisterin-wenn-ich-puzzles-mache-ruecken-alle-probleme-in-den-hintergrund",
       "source": "SRF Good News",
       "lang": "de"
     },
     {
-      "title": "Advent, Advent, das vierte Lichtlein brennt!",
-      "text": "Heute ist der vierte Advent – Zeit für die letzte Ausgabe unserer Good Christmas Kampagne. Was euch erwartet? Weihnachtliche Good News und jede Menge Geschenke-Inspiration.",
-      "link": "https://goodnews.eu/advent-advent-das-vierte-lichtlein-brennt/",
+      "title": "Mehrheit steht hinter dem öffentlich-rechtlichen Rundfunk, Hoffnung im Kampf gegen Blasenkrebs, Forschende bringen Holz ohne Strom zum Leuchten",
+      "text": "Gute Nachrichten für einen wieder länger werdenden Tag.",
+      "link": "https://goodnews.eu/mehrheit-steht-hinter-dem-oeffentlich-rechtlichen-rundfunk-hoffnung-im-kampf-gegen-blasenkrebs-forschende-bringen-holz-ohne-strom-zum-leuchten/",
       "source": "Good News",
       "lang": "de"
     },
     {
-      "title": "How Bogotá Took Back Its Streets With Paint and Plants",
-      "text": "The junction between Calle 75 and Carrera 22 used to be a pedestrian’s nightmare, recalls Johanna Morales. In Bogotá’s bohemian San Felipe neighborhood, reckless driving and insufficient speed restrictions had made crossing the road a…",
-      "link": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
-      "source": "Reasons to be Cheerful",
-      "lang": "en"
-    },
-    {
-      "title": "Global fire emissions hit record low, global literacy rises, healthy dirt for children",
-      "text": "Today in Squirrel News, global fire emissions fall to the lowest level in 24 years; the global literacy rate continues to rise; and a new study shows how playing in dirt is good for kids. Source",
-      "link": "https://squirrel-news.net/news/global-fire-emissions-hit-record-low-global-literacy-rises-healthy-dirt-for-children/",
-      "source": "Squirrel News",
-      "lang": "en"
-    },
-    {
-      "title": "Solar Panels Power Ohio Water Treatment Plant While Floating on its Reservoir",
-      "text": "Clearing two hurdles in one jump, an Ohio city has reined in a water utility’s power consumption with a floating solar panel array on its reservoir. Generating the same amount of power with half the land as a conventional solar farm, the 2…",
-      "link": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
+      "title": "Ancient Forests Swallowed by the Ocean Have Become ‘Peat Reefs’ Teeming with Marine Life",
+      "text": "Ancient forests that grew on the coast of Mozambique thousands of years ago have been found again beneath the sea, where they now teem with marine life at similar levels of biodiversity to coral reefs. The discovery raises the question of…",
+      "link": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
       "source": "Good News Network",
       "lang": "en"
+    },
+    {
+      "title": "Ausstellung «Future Fashion» – Mode der Zukunft: Weniger Verschleiss, mehr Kreativität",
+      "text": "Eine Ausstellung im Kornhausforum in Bern stellt nachhaltige lokale Mode vor.",
+      "link": "https://www.srf.ch/kultur/gesellschaft-religion/ausstellung-future-fashion-mode-der-zukunft-weniger-verschleiss-mehr-kreativitaet",
+      "source": "SRF Good News",
+      "lang": "de"
+    },
+    {
+      "title": "Rekordstrafe für TikTok, HPV-Impfung zeigt Wirkung, Deutschland verbraucht weniger Energie",
+      "text": "Sechs gute Nachrichten für einen guten Start ins Wochenende.",
+      "link": "https://goodnews.eu/rekordstrafe-fuer-tiktok-hpv-impfung-zeigt-wirkung-deutschland-verbraucht-weniger-energie/",
+      "source": "Good News",
+      "lang": "de"
     }
   ]
 }
